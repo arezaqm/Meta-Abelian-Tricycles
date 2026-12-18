@@ -1,0 +1,322 @@
+[
+ {
+  "file": "natt108__controlled-CZ_ladder_3_terms__y3_deg12.npy",
+  "code": "natt108",
+  "n": 108,
+  "k": 6,
+  "construction": "controlled-CZ, ladder (3 terms)",
+  "gates": 864,
+  "valid": true,
+  "yield_lb": 3,
+  "yield_ub": 3,
+  "yield_status": "exact",
+  "max_degree": 12,
+  "degree_per_block": [
+   12,
+   12,
+   12
+  ],
+  "greedy_depth": 17,
+  "source": "results_s4smoke/yield3_gates/s4_ours__i1s0__s4.1__y3_d12_g864_03fdecbe22.npy"
+ },
+ {
+  "file": "mt108__labelled-pair_controlled-CZ_index-2_D=2__y4_deg14.npy",
+  "code": "mt108",
+  "n": 108,
+  "k": 6,
+  "construction": "labelled-pair controlled-CZ, index-2, D=2",
+  "gates": 1296,
+  "valid": true,
+  "yield_lb": 4,
+  "yield_ub": 4,
+  "yield_status": "exact",
+  "max_degree": 14,
+  "degree_per_block": [
+   12,
+   14,
+   12
+  ],
+  "greedy_depth": 20,
+  "source": "data/gates/hiyield_mt108_i2_D2_y4_gates.npy"
+ },
+ {
+  "file": "mt108_15__STCP_cup_product__y3_deg128.npy",
+  "code": "mt108_15",
+  "n": 108,
+  "k": 15,
+  "construction": "STCP (cup product)",
+  "gates": 13824,
+  "valid": true,
+  "yield_lb": 3,
+  "yield_ub": 6,
+  "yield_status": "range",
+  "max_degree": 128,
+  "degree_per_block": [
+   128,
+   128,
+   128
+  ],
+  "greedy_depth": 183,
+  "source": "data/gates/mt108_15_stcp.npy"
+ },
+ {
+  "file": "mt180_12__labelled-pair_controlled-CZ_index-2_D=2__y4_deg21.npy",
+  "code": "mt180_12",
+  "n": 180,
+  "k": 12,
+  "construction": "labelled-pair controlled-CZ, index-2, D=2",
+  "gates": 2160,
+  "valid": true,
+  "yield_lb": 4,
+  "yield_ub": 4,
+  "yield_status": "exact",
+  "max_degree": 21,
+  "degree_per_block": [
+   12,
+   21,
+   12
+  ],
+  "greedy_depth": 25,
+  "source": "data/gates/hiyield_mt180_12_i2_D2_y4_gates.npy"
+ },
+ {
+  "file": "dz8_c2__STCP__y2_deg8.npy",
+  "code": "dz8_c2",
+  "n": 240,
+  "k": 6,
+  "construction": "STCP",
+  "gates": 1920,
+  "valid": true,
+  "yield_lb": 2,
+  "yield_ub": 2,
+  "yield_status": "exact",
+  "max_degree": 8,
+  "degree_per_block": [
+   8,
+   8,
+   8
+  ],
+  "greedy_depth": 8,
+  "source": "data/gates/N080_Dih_Z20xZ2__9fc1f_2-4-2_b7113fd8__stcp_y2_d8.npy"
+ },
+ {
+  "file": "dz8_c5__controlled-CZ_ladder__y3_deg16.npy",
+  "code": "dz8_c5",
+  "n": 192,
+  "k": 6,
+  "construction": "controlled-CZ, ladder",
+  "gates": 2048,
+  "valid": true,
+  "yield_lb": 3,
+  "yield_ub": 3,
+  "yield_status": "exact",
+  "max_degree": 16,
+  "degree_per_block": [
+   16,
+   12,
+   16
+  ],
+  "greedy_depth": 23,
+  "source": "results_s4smoke_ab/yield3_gates/s4_c5__i2s0__s4.1__y3_d16_g2048_0329112965.npy"
+ },
+ {
+  "file": "dz8_c4__controlled-CZ__y2_deg8.npy",
+  "code": "dz8_c4",
+  "n": 240,
+  "k": 6,
+  "construction": "controlled-CZ",
+  "gates": 1280,
+  "valid": true,
+  "yield_lb": 2,
+  "yield_ub": 2,
+  "yield_status": "exact",
+  "max_degree": 8,
+  "degree_per_block": [
+   8,
+   8,
+   8
+  ],
+  "greedy_depth": 12,
+  "source": "data/gates/N080_Z20_19Z4_0cbe3_2-4-2_0d6e61f1__cz_y2_d8.npy"
+ },
+ {
+  "file": "dz8_c3__controlled-CZ__y2_deg8.npy",
+  "code": "dz8_c3",
+  "n": 240,
+  "k": 6,
+  "construction": "controlled-CZ",
+  "gates": 1280,
+  "valid": true,
+  "yield_lb": 2,
+  "yield_ub": 2,
+  "yield_status": "exact",
+  "max_degree": 8,
+  "degree_per_block": [
+   8,
+   8,
+   8
+  ],
+  "greedy_depth": 13,
+  "source": "data/gates/N080_Z40_39Z2_8488e_2-4-2_631a44e0__cz_y2_d8.npy"
+ },
+ {
+  "file": "Z4_3Z10s2_n120k6_c181__labelled-pair_controlled-CZ_index-4_D=3__y2_deg21.npy",
+  "code": "Z4_3Z10s2_n120k6_c181",
+  "n": 120,
+  "k": 6,
+  "construction": "labelled-pair controlled-CZ, index-4, D=3",
+  "gates": 840,
+  "valid": true,
+  "yield_lb": 2,
+  "yield_ub": 2,
+  "yield_status": "exact",
+  "max_degree": 21,
+  "degree_per_block": [
+   21,
+   15,
+   21
+  ],
+  "greedy_depth": 26,
+  "source": "data/gates/hiyield_c181_i4D3_D3_y2_gates.npy"
+ },
+ {
+  "file": "Dic12_n144k6_c202__labelled-pair_controlled-CZ_index-4_D=2__y3_deg21.npy",
+  "code": "Dic12_n144k6_c202",
+  "n": 144,
+  "k": 6,
+  "construction": "labelled-pair controlled-CZ, index-4, D=2",
+  "gates": 1536,
+  "valid": true,
+  "yield_lb": 3,
+  "yield_ub": 3,
+  "yield_status": "exact",
+  "max_degree": 21,
+  "degree_per_block": [
+   16,
+   21,
+   16
+  ],
+  "greedy_depth": 24,
+  "source": "data/gates/hiyield_c202_i4D2_D2_y3_gates.npy"
+ },
+ {
+  "file": "Dic12_n144k6_c214__labelled-pair_controlled-CZ_index-2_D=2__y3_deg15.npy",
+  "code": "Dic12_n144k6_c214",
+  "n": 144,
+  "k": 6,
+  "construction": "labelled-pair controlled-CZ, index-2, D=2",
+  "gates": 1344,
+  "valid": true,
+  "yield_lb": 3,
+  "yield_ub": 3,
+  "yield_status": "exact",
+  "max_degree": 15,
+  "degree_per_block": [
+   14,
+   15,
+   14
+  ],
+  "greedy_depth": 22,
+  "source": "data/gates/hiyield_c214_i2D3_D2_y3_gates.npy"
+ },
+ {
+  "file": "Dic18_n216k12_c321__labelled-pair_controlled-CZ_index-2_D=2__y4_deg36.npy",
+  "code": "Dic18_n216k12_c321",
+  "n": 216,
+  "k": 12,
+  "construction": "labelled-pair controlled-CZ, index-2, D=2",
+  "gates": 2304,
+  "valid": true,
+  "yield_lb": 4,
+  "yield_ub": 4,
+  "yield_status": "exact",
+  "max_degree": 36,
+  "degree_per_block": [
+   16,
+   36,
+   16
+  ],
+  "greedy_depth": 44,
+  "source": "data/gates/hiyield_c321_i2D2_D2_y4_gates.npy"
+ },
+ {
+  "file": "Dic18_n216k6_c326__labelled-pair_controlled-CZ_index-2_D=1__y2_deg13.npy",
+  "code": "Dic18_n216k6_c326",
+  "n": 216,
+  "k": 6,
+  "construction": "labelled-pair controlled-CZ, index-2, D=1",
+  "gates": 1296,
+  "valid": true,
+  "yield_lb": 2,
+  "yield_ub": 2,
+  "yield_status": "exact",
+  "max_degree": 13,
+  "degree_per_block": [
+   9,
+   13,
+   9
+  ],
+  "greedy_depth": 14,
+  "source": "data/gates/hiyield_c326_i2D2_D1_y2_gates.npy"
+ },
+ {
+  "file": "Dic18_n216k9_c334__labelled-pair_controlled-CZ_index-4_D=1__y2_deg19.npy",
+  "code": "Dic18_n216k9_c334",
+  "n": 216,
+  "k": 9,
+  "construction": "labelled-pair controlled-CZ, index-4, D=1",
+  "gates": 1152,
+  "valid": true,
+  "yield_lb": 2,
+  "yield_ub": 2,
+  "yield_status": "exact",
+  "max_degree": 19,
+  "degree_per_block": [
+   8,
+   19,
+   8
+  ],
+  "greedy_depth": 19,
+  "source": "data/gates/hiyield_c334_i4D2_D1_y2_gates.npy"
+ },
+ {
+  "file": "Dic20_n240k12_c397__labelled-pair_controlled-CZ_index-4_D=2__y4_deg22.npy",
+  "code": "Dic20_n240k12_c397",
+  "n": 240,
+  "k": 12,
+  "construction": "labelled-pair controlled-CZ, index-4, D=2",
+  "gates": 1920,
+  "valid": true,
+  "yield_lb": 4,
+  "yield_ub": 4,
+  "yield_status": "exact",
+  "max_degree": 22,
+  "degree_per_block": [
+   16,
+   22,
+   16
+  ],
+  "greedy_depth": 26,
+  "source": "data/gates/hiyield_c397_i4D2_D2_y4_gates.npy"
+ },
+ {
+  "file": "Dic20_n240k6_c427__labelled-pair_controlled-CZ_index-4_D=2__y3_deg36.npy",
+  "code": "Dic20_n240k6_c427",
+  "n": 240,
+  "k": 6,
+  "construction": "labelled-pair controlled-CZ, index-4, D=2",
+  "gates": 3200,
+  "valid": true,
+  "yield_lb": 3,
+  "yield_ub": 3,
+  "yield_status": "exact",
+  "max_degree": 36,
+  "degree_per_block": [
+   20,
+   36,
+   20
+  ],
+  "greedy_depth": 40,
+  "source": "data/gates/hiyield_c427_i4D2_D2_y3_gates.npy"
+ }
+]
